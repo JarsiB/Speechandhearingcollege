@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Speech & Hearing College</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+/>
+    <style>
+
+        html, body {
+  overflow-x: hidden !important;
+  scroll-behavior: smooth;
+}
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+
+      /* NAVBAR */
+      .ns-navbar {
+  background: transparent !important;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      }
+      /* NAVBAR TEXT – BEFORE SCROLL (WHITE) */
+.ns-navbar .nav-link,
+.ns-nav-title span,
+.ns-navbar .dropdown-toggle,
+.ns-navbar .bi {
+  color: #ffffff !important;
+}
+
+/* Apply Now button before scroll */
+.ns-navbar .ns-apply-btn {
+  background: #ffffff;
+  color: #2563eb;
+}
+
+/* NAVBAR TEXT – AFTER SCROLL (BLACK) */
+.ns-navbar.scrolled .nav-link,
+.ns-navbar.scrolled .nav-link:hover,
+.ns-navbar.scrolled .dropdown-toggle,
+.ns-navbar.scrolled .ns-nav-title span:first-child {
+  color: #111827 !important;
+}
+
+.ns-navbar.scrolled .ns-nav-title span:last-child {
+  color: #2563eb !important;
+}
+
+/* Apply Now button after scroll */
+.ns-navbar.scrolled .ns-apply-btn {
+  background: #2563eb;
+  color: #ffffff;
+}
+/* APPLY BUTTON ICON – BEFORE SCROLL (BLUE) */
+.ns-navbar .ns-apply-btn i {
+  color: #2563eb !important;
+}
+
+/* APPLY BUTTON ICON – AFTER SCROLL (WHITE) */
+.ns-navbar.scrolled .ns-apply-btn i {
+  color: #ffffff !important;
+}
+
+/* NAVBAR AFTER SCROLL */
+.ns-navbar.scrolled {
+  background: #ffffff !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+
+}
+      .ns-nav-logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        background: #1d4ed8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 10px;
+      }
+      .ns-nav-title {
+        font-weight: 700;
+        font-size: 1.5rem;
+        line-height: 1.1;
+      }
+      .ns-nav-title span:first-child {
+        color: #111827;
+      }
+      .ns-nav-title span:last-child {
+        color: #2563eb;
+      }
+      .ns-nav-link {
+        font-weight: 500;
+        color: #4b5563 !important;
+      }
+      .ns-nav-link.active {
+        color: #2563eb !important;
+      }
+      .ns-nav-link:hover {
+        color: #1d4ed8 !important;
+      }
+      .ns-apply-btn {
+        border-radius: 999px;
+        padding: 0.55rem 1.4rem;
+        font-weight: 600;
+        background: #2563eb;
+        border: none;
+        /* box-shadow: 0 10px 20px rgba(37, 99, 235, 0.35); */
+      }
+      .ns-apply-btn:hover {
+        background: #1d4ed8;
+        color: #ffffff;
+      }
+      /* NAVBAR TOGGLER ICON BEFORE SCROLL (WHITE) */
+.ns-navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* NAVBAR TOGGLER BORDER WHITE BEFORE SCROLL */
+.ns-navbar .navbar-toggler {
+  border-color: rgba(255,255,255,0.6) !important;
+}
+
+/* AFTER SCROLL = BLACK ICON */
+.ns-navbar.scrolled .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* AFTER SCROLL BORDER DARK */
+.ns-navbar.scrolled .navbar-toggler {
+  border-color: rgba(0,0,0,0.4) !important;
+}
+
+
+      /* HERO SLIDES */
+      .ns-hero {
+        position: relative;
+        min-height: 75vh !important;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        background-size: cover !important;
+        background-position: center !important;
+      }
+
+      /* Gradient Overlay (lighter version) */
+      .ns-hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            to bottom,
+            rgba(15, 23, 42, 0.25),
+            rgba(15, 23, 42, 0.55)
+          ),
+          radial-gradient(
+            circle at top left,
+            rgba(37, 99, 235, 0.2),
+            transparent 40%
+          );
+        z-index: 0;
+      }
+
+      .ns-hero > .container {
+        position: relative;
+        z-index: 2;
+      }
+
+      .ns-hero-title {
+        font-size: clamp(2.6rem, 4vw, 3.8rem);
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+      .ns-highlight {
+        color: #60a5fa;
+      }
+
+      .ns-hero-text {
+        font-size: 1.1rem;
+        max-width: 540px;
+      }
+
+      .ns-btn-main {
+        border-radius: 999px;
+        padding: 0.8rem 1.8rem;
+        font-weight: 600;
+        background: #2563eb;
+        border: none;
+      }
+      .ns-btn-main:hover {
+        background: #1d4ed8;
+      }
+
+      .ns-btn-secondary {
+        border-radius: 999px;
+        padding: 0.8rem 1.8rem;
+        font-weight: 600;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        background: rgba(255, 255, 255, 0.1);
+        color: #ffffff;
+        backdrop-filter: blur(6px);
+      }
+      .ns-btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+
+      .ns-carousel-item {
+        transition: opacity 1s ease-in-out;
+      }
+
+      @media (max-width: 767.98px) {
+        .ns-hero {
+          text-align: center;
+          justify-content: center;
+        }
+        .ns-hero-text {
+          margin: 0 auto;
+        }
+        .ns-btn-group {
+          justify-content: center;
+        }
+      }
+
+      /* ===== MOBILE (0–576px) ===== */
+@media (max-width: 576px) {
+  
+  /* NAVBAR */
+  .ns-nav-title {
+    font-size: 0.95rem;
+    line-height: 1.1;
+  }
+
+  .ns-apply-btn {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.85rem;
+  }
+
+  /* HERO SECTION */
+  .ns-hero {
+    text-align: center;
+    min-height: 40vh;
+    padding: 2rem 0;
+  }
+
+  .ns-hero-title {
+    font-size: 1.9rem;
+    line-height: 1.3;
+  }
+
+  .ns-hero-text {
+    font-size: 0.95rem;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .ns-btn-main,
+  .ns-btn-secondary {
+    padding: 0.65rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .ns-btn-group {
+    justify-content: center;
+  }
+}
+
+
+
+
+
+/*  */
+
+.mv-card-style {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* ensures equal height */
+}
+
+@media(min-width: 992px) {
+  .mv-card-style {
+    flex-direction: row;
+  }
+}
+
+.mv-card-text,
+.mv-card-img {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertically align */
+}
+
+.mv-card-text {
+  padding: 22px;
+}
+
+.mv-card-text h5 {
+  color: #6c1ab5;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mv-card-text h3 {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.mv-card-text p {
+  color: #555;
+  line-height: 1.55;
+  font-size: 0.94rem;
+}
+
+.mv-card-img {
+  position: relative;
+  height: 100%; /* SAME HEIGHT IMAGE AREA */
+}
+
+.mv-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mv-card-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #ffc107;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+/* Mobile optimization */
+@media(max-width: 991px) {
+  .mv-card-img {
+    height: 200px; /* equal height on mobile */
+  }
+}
+
+
+    </style>
+  </head>
+
+  <body>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 900,        // Animation duration in ms
+    easing: 'ease-in-out', // Smooth transition
+    once: true,            // Animation occurs only once
+    mirror: false          // Disable reverse animation on scroll up
+  });
+</script>
+
+    <!-- NAVBAR -->
+     <nav class="navbar navbar-expand-lg ns-navbar fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <!-- <div class="ns-nav-logo">
+            <i
+              class="bi bi-earbuds"
+              style="font-size: 1.2rem; color: #e5e7eb"
+            ></i>
+          </div> -->
+          <div class="ns-nav-title">
+            <span data-aos="zoom-in"> Speech &amp;</span><br />
+            <span data-aos="zoom-in">Hearing College</span>
+          </div>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul
+            class="navbar-nav ms-auto align-items-lg-center mb-2 mb-lg-0 gap-lg-3"
+          >
+            <li class="nav-item" data-aos="zoom-in">
+              <a class="ns-nav-link  nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item" data-aos="zoom-in">
+              <a class="ns-nav-link nav-link" href="about.html">About Us</a>
+            </li>
+
+            <li class="nav-item dropdown" data-aos="zoom-in">
+              <a
+                class="ns-nav-link nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                >Academics</a
+              >
+             <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="Department.html">Departments </a></li>
+                <li><a class="dropdown-item" href="Research.html">Research </a></li>
+                <!-- <li>
+                  <a class="dropdown-item" href="#">Diploma & Certificate</a>
+                </li> -->
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown" data-aos="zoom-in">
+              <a
+                class="ns-nav-link nav-link dropdown-toggle"
+                data-bs-toggle="dropdown"
+                >Services</a
+              >
+             <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="ClinicalServices.html">Clinical Services </a></li>
+                <!-- <li><a class="dropdown-item" href="#">Research </a></li> -->
+                <!-- <li>
+                  <a class="dropdown-item" href="#">Diploma & Certificate</a>
+                </li> -->
+              </ul>
+            </li>
+
+            <!-- <li class="nav-item" data-aos="zoom-in">
+              <a class="ns-nav-link nav-link" href="#">Clinical Services</a>
+            </li> -->
+            <li class="nav-item" data-aos="zoom-in">
+              <a class="ns-nav-link nav-link" href="students-life.html">Student Life</a>
+            </li>
+            <li class="nav-item0" data-aos="zoom-in">
+              <a class="ns-nav-link nav-link" href="contact.html">Contact</a>
+            </li>
+
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0" data-aos="zoom-in">
+  <a href="admissions.html" class="ns-apply-btn d-flex align-items-center gap-2 text-decoration-none">
+    <i class="bi bi-mortarboard-fill"></i>
+    <span>Apply Now</span>
+  </a>
+</li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+<!-- ABOUT US HERO -->
+<section class="about-hero-dark d-flex align-items-center justify-content-center">
+  <div class="text-center">
+    <h1 class="about-heading" data-aos="zoom-in">Admissions 2025</h1>
+    <p class="about-subtitle" data-aos="zoom-in">Your future in healthcare Starts here.</p>
+  </div>
+</section>
+
+<style>
+.about-hero-dark {
+  background: #0b152a; /* dark navy-blue */
+  color: #ffffff;
+  height: 45vh; /* adjust height if needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+/* Title */
+.about-heading {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+/* Subtitle */
+.about-subtitle {
+  font-size: 1.05rem;
+  color: #cbd5e1; /* light white-blue text */
+  margin: 0;
+}
+
+/* Mobile center adjust */
+@media (max-width: 768px) {
+  .about-hero-dark {
+    height: 35vh;
+  }
+  .about-subtitle {
+    font-size: 0.95rem;
+  }
+}
+</style>
+
+
+<section class="eligibility-section py-5">
+  <div class="container">
+
+    <!-- Heading -->
+    <h2 class="elig-title mb-4"  data-aos="fade-right">Eligibility Criteria</h2>
+
+    <!-- Card 1 -->
+    <div class="elig-card mb-4">
+      <h4 class="elig-program-title"  data-aos="fade-right">
+        Bachelor in Audiology &amp; Speech-Language Pathology (B.ASLP)
+      </h4>
+      <ul class="elig-list">
+        <li  data-aos="fade-right">Passed 10+2 or equivalent examination from a recognized board.</li>
+        <li  data-aos="fade-right">
+          Subjects: Physics, Chemistry, and Biology/Mathematics/Computer Science.
+        </li>
+        <li  data-aos="fade-right">
+          Minimum aggregate of 50% (45% for reserved categories).
+        </li>
+      </ul>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="elig-card">
+      <h4 class="elig-program-title"  data-aos="fade-right">
+        Master of Science (Audiology / SLP)
+      </h4>
+      <ul class="elig-list">
+        <li  data-aos="fade-right">
+          B.ASLP / B.Sc (Speech &amp; Hearing) degree from a recognized university.
+        </li>
+        <li  data-aos="fade-right">Completion of mandatory internship.</li>
+        <li  data-aos="fade-right">Valid score in the entrance examination.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<style>
+/* Section background (optional) */
+.eligibility-section {
+  background: #ffffff;
+}
+
+/* Main heading */
+.elig-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Card style */
+.elig-card {
+  background: #f1f7ff;              /* light blue like screenshot */
+  border-radius: 24px;
+  padding: 22px 26px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+}
+
+/* Program title */
+.elig-program-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f3f91;                   /* deep blue heading */
+  margin-bottom: 10px;
+}
+
+/* List styling */
+.elig-list {
+  margin: 0;
+  padding-left: 1.2rem;             /* normal bullet indent */
+}
+
+.elig-list li {
+  margin-bottom: 6px;
+  font-size: 0.98rem;
+  color: #374151;
+}
+
+/* Responsive tweaks (optional) */
+@media (max-width: 575.98px) {
+  .elig-title {
+    font-size: 1.6rem;
+  }
+  .elig-card {
+    padding: 18px 18px;
+  }
+}
+</style>
+
+<section class="application-section py-5">
+  <div class="container">
+
+    <h2 class="app-title mb-4"  data-aos="fade-right">Application Process</h2>
+
+    <div class="app-timeline">
+
+      <!-- Step 1 -->
+      <div class="app-step" data-aos="fade-right">
+        <div class="app-marker"></div>
+        <div class="app-content">
+          <h5 class="app-step-title">Step 1: Online Registration</h5>
+          <p class="app-step-text">
+            Fill out the application form on our portal and pay the application fee.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="app-step" data-aos="fade-right">
+        <div class="app-marker"></div>
+        <div class="app-content">
+          <h5 class="app-step-title">Step 2: Entrance Exam</h5>
+          <p class="app-step-text">
+            Appear for the All India Entrance Examination conducted by the college.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="app-step" data-aos="fade-right">
+        <div class="app-marker"></div>
+        <div class="app-content">
+          <h5 class="app-step-title">Step 3: Merit List &amp; Counseling</h5>
+          <p class="app-step-text">
+            Check the merit list and attend the counseling session for seat allotment.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="app-step" data-aos="fade-right">
+        <div class="app-marker"></div>
+        <div class="app-content">
+          <h5 class="app-step-title">Step 4: Document Verification</h5>
+          <p class="app-step-text">
+            Submit original documents and pay the admission fees to confirm your seat.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.application-section {
+  background: #ffffff;
+}
+
+/* Heading */
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Timeline container */
+.app-timeline {
+  position: relative;
+  margin-left: 36px;   /* space so text doesn’t touch line */
+  padding-left: 24px;
+}
+
+/* Vertical line */
+.app-timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  background: #cde0ff;   /* light blue line */
+}
+
+/* Each step */
+.app-step {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+/* Outer circle */
+.app-marker {
+  position: absolute;
+  left: -4px;
+  top: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #2563eb;
+  background: #ffffff;
+}
+
+/* Inner filled dot */
+.app-marker::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: #2563eb;
+}
+
+/* Text block */
+.app-content {
+  margin-left: 22px;
+}
+
+.app-step-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.app-step-text {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.96rem;
+}
+
+/* Responsive */
+@media (max-width: 575.98px) {
+  .app-title {
+    font-size: 1.6rem;
+  }
+  .app-timeline {
+    margin-left: 26px;
+    padding-left: 18px;
+  }
+  .app-step {
+    margin-bottom: 20px;
+  }
+}
+</style>
+<section class="faq-section py-5">
+  <div class="container">
+
+    <!-- Heading with icon -->
+    <div class="d-flex align-items-center mb-4"  data-aos="fade-right">
+      <span class="faq-icon me-2">
+        <i class="fa-regular fa-circle-question"></i>
+      </span>
+      <h2 class="faq-title mb-0">Frequently Asked Questions</h2>
+    </div>
+
+    <!-- Accordion -->
+    <div class="accordion" id="faqAccordion">
+
+      <!-- FAQ 1 -->
+      <div class="accordion-item faq-item mb-3">
+        <h2 class="accordion-header" id="faqHeadingOne"  data-aos="fade-right">
+          <button
+            class="accordion-button collapsed faq-question"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#faqOne"
+            aria-expanded="false"
+            aria-controls="faqOne"
+          >
+            Is there a hostel facility for outstation students?
+          </button>
+        </h2>
+        <div
+          id="faqOne"
+          class="accordion-collapse collapse"
+          aria-labelledby="faqHeadingOne"
+          data-bs-parent="#faqAccordion"
+        >
+          <div class="accordion-body faq-answer">
+            Yes, we have separate hostels for boys and girls within the campus
+            with 24/7 security and mess facilities.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="accordion-item faq-item mb-3">
+        <h2 class="accordion-header" id="faqHeadingTwo"  data-aos="fade-right">
+          <button
+            class="accordion-button collapsed faq-question"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#faqTwo"
+            aria-expanded="false"
+            aria-controls="faqTwo"
+          >
+            What is the medium of instruction?
+          </button>
+        </h2>
+        <div
+          id="faqTwo"
+          class="accordion-collapse collapse"
+          aria-labelledby="faqHeadingTwo"
+          data-bs-parent="#faqAccordion"
+        >
+          <div class="accordion-body faq-answer">
+            The medium of instruction for all courses is English. Students are
+            expected to have basic proficiency in English.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="accordion-item faq-item">
+        <h2 class="accordion-header" id="faqHeadingThree"  data-aos="fade-right">
+          <button
+            class="accordion-button collapsed faq-question"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#faqThree"
+            aria-expanded="false"
+            aria-controls="faqThree"
+          >
+            Does the college provide internship opportunities?
+          </button>
+        </h2>
+        <div
+          id="faqThree"
+          class="accordion-collapse collapse"
+          aria-labelledby="faqHeadingThree"
+          data-bs-parent="#faqAccordion"
+        >
+          <div class="accordion-body faq-answer">
+            Yes, the final year of the B.ASLP program includes a mandatory
+            internship at our hospital partners and clinics.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.faq-section {
+  background: #ffffff;
+}
+
+.faq-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #eef3ff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.faq-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Card style */
+.faq-item {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+/* Accordion button (question row) */
+.faq-question {
+  background: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #111827;
+  padding: 16px 20px;
+  border-radius: 20px;
+}
+
+/* Remove default borders / focus outline look */
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background: #ffffff;
+  color: #111827;
+  box-shadow: none;
+}
+
+/* Answer text */
+.faq-answer {
+  font-size: 0.96rem;
+  color: #4b5563;
+  padding: 0 20px 16px 20px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 575.98px) {
+  .faq-title {
+    font-size: 1.6rem;
+  }
+  .faq-question {
+    font-size: 0.98rem;
+    padding: 14px 16px;
+  }
+}
+</style>
+
+<footer class="sh-footer pt-5 pb-3">
+  <div class="container">
+    <div class="row g-4 pb-4">
+
+      <!-- Brand + About -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="d-flex align-items-center mb-3">
+          <!-- <div class="sh-foot-logo me-2">
+<i class="bi bi-ear me-1"></i><i class="bi bi-chat-dots-fill"></i>
+          </div> -->
+          <h5 class="mb-0 fw-semibold" data-aos="zoom-in" >Speech &amp; Hearing College</h5>
+        </div>
+        <p class="sh-foot-text" data-aos="zoom-in">
+          Dedicated to excellence in speech, language, and hearing sciences.
+          Preparing future audiologists and speech-language pathologists to
+          provide compassionate, evidence-based care.
+        </p>
+        <div class="d-flex gap-3 mt-3" data-aos="zoom-in">
+          <a href="#" class="sh-social"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="sh-social"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="sh-social"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="sh-social"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="sh-foot-heading" data-aos="zoom-in">Quick Links</h6>
+        <ul class="list-unstyled sh-foot-list"data-aos="zoom-in"    >
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="students-life.html">Student Life</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Academics & Care -->
+      <div class="col-6 col-md-3 col-lg-3">
+        <h6 class="sh-foot-heading" data-aos="zoom-in">Academics &amp; Care</h6>
+        <ul class="list-unstyled sh-foot-list"data-aos="zoom-in">
+          <li><a href="Department.html">Departments</a></li>
+          <li><a href="Research.html">Research &amp; Labs</a></li>
+          <li><a href="ClinicalServices.html">Clinical Services</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <h6 class="sh-foot-heading" data-aos="zoom-in">Contact Us</h6>
+        <ul class="list-unstyled sh-foot-contact" data-aos="zoom-in">
+          <li>
+            <i class="bi bi-geo-alt"></i>
+            <span>Your Address</span>
+          </li>
+          <li>
+            <i class="bi bi-telephone"></i>
+            <span>Your phone Number</span>
+          </li>
+          <li>
+            <i class="bi bi-envelope"></i>
+            <span>Your Email</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="sh-foot-divider">
+
+    <div class="text-center pt-2">
+      <small class="sh-foot-copy">
+        &copy; 2025 Speech &amp; Hearing College. All rights reserved.
+      </small>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .sh-footer {
+    background: #020617;
+    color: #e5e7eb;
+  }
+
+  .sh-foot-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+    background: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #ffffff;
+  }
+
+  .sh-foot-text {
+    font-size: 0.92rem;
+    color: #9ca3af;
+    max-width: 260px;
+  }
+
+  .sh-foot-heading {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+
+  .sh-foot-list li {
+    margin-bottom: 0.4rem;
+  }
+  .sh-foot-list a {
+    font-size: 0.9rem;
+    color: #cbd5f5;
+    text-decoration: none;
+  }
+  .sh-foot-list a:hover {
+    color: #60a5fa;
+  }
+
+  .sh-foot-contact li {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.9rem;
+    color: #cbd5f5;
+  }
+  .sh-foot-contact i {
+    color: #60a5fa;
+    margin-top: 2px;
+  }
+
+  .sh-social {
+    font-size: 1.1rem;
+    color: #cbd5f5;
+    text-decoration: none;
+  }
+  .sh-social:hover {
+    color: #60a5fa;
+  }
+
+  .sh-foot-divider {
+    border-color: rgba(148, 163, 184, 0.3);
+    margin: 1.5rem 0 0.75rem;
+  }
+
+  .sh-foot-copy {
+    color: #9ca3af;
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 767.98px) {
+    .sh-foot-text {
+      max-width: 100%;
+    }
+  }
+</style>
+
+<script>
+  window.addEventListener("scroll", function () {
+    const navbar = document.querySelector(".ns-navbar");
+
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+<script>
+  // Make clicked nav link blue (active)
+  const navLinks = document.querySelectorAll('.ns-navbar .ns-nav-link');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', function () {
+      // remove active from all
+      navLinks.forEach(l => l.classList.remove('active'));
+      // add active to clicked one
+      this.classList.add('active');
+    });
+  });
+</script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
